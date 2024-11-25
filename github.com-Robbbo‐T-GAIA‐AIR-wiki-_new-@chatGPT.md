@@ -1,6 +1,6 @@
 ** **Progreso en el desarrollo** ** de la **AGI** **MAGIA: Un Marco Abierto para la Inteligencia Artificial General**! 
 
-¡Claro! A continuación, he revisado el documento y he asignado a cada parte relevante un **código inmutable** para facilitar su identificación y referencia futura. Estos códigos pueden ser utilizados para la gestión documental, seguimiento de versiones y para asegurar la trazabilidad del contenido. He mantenido el formato estilo wiki y he asegurado que el contenido sea relevante para su publicación.
+he asignado a cada parte relevante un **código inmutable** para facilitar su identificación y referencia futura. Estos códigos pueden ser utilizados para la gestión documental, seguimiento de versiones y para asegurar la trazabilidad del contenido. He mantenido el formato estilo wiki y he asegurado que el contenido sea relevante para su publicación.
 
 ---
 
